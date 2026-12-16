@@ -1,0 +1,4 @@
+1. Open the assigned chart from the assessment portal.
+2. Read the assignment ID (36578c31eff91276611fa00d) and whole-dollar values for date codes D01 through D12.
+3. Format the output as a JSON object with top-level keys "assignment" and "values", mapping each date code to its integer value.
+4. Save the output to report.json and commit alongside README.md and extract.txt.
