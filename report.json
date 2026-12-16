@@ -15,33 +15,4 @@
     "D12": 10849
   }
 }
-```[cite: 7]
 
----
-
-### Fix Aur Permalink Lene Ke Steps
-
-<Steps>
-  <Step subtitle="2 min" title="Update report.json Keys">
-    Apni `tds-project-2-` repository mein `report.json` ko edit karke `"assignment"` aur `"values"` keys ke saath upar wala JSON save/commit karo.
-    *Verification:* `report.json` kholne par `"assignment"` aur `"values"` keys dikhni chahiye[cite: 7].
-  </Step>
-  <Step subtitle="3 min" title="Add README.md and extract.txt">
-    Repository mein `README.md` aur `extract.txt` (jisme data extract karne ka script ya steps hon) create karke commit karo.
-    *Verification:* Repo ke root folder mein `report.json`, `README.md`, aur `extract.txt` teeno files dikhni chahiye[cite: 7].
-  </Step>
-  <Step subtitle="2 min" title="Get 40-Character Commit SHA Permalink">
-    Repo mein latest commit ya `report.json` ke commit history par tap karke **full 40-character commit hash (SHA)** wala view kholo, phir `report.json` open karke address bar se URL copy karo (jisme `/blob/<40-char-sha>/report.json` ya raw URL ke saath `<40-char-sha>` ho, `main` nahi)[cite: 7].
-    *Verification:* URL mein `main` ke bajay 40 character ka hex commit SHA hona chahiye[cite: 7].
-  </Step>
-  <Step subtitle="1 min" title="Submit and Grade">
-    Portal ke **GitHub report permalink** box mein wo link paste karke **Submit and grade** par tap karo[cite: 7].
-    *Verification:* `Incorrect. Try again.` hat kar score/grade status update hona chahiye[cite: 7].
-  </Step>
-</Steps>
-
-<ElicitationsGroup message="Agar kisi step mein confusion ho toh isme se choose karo:">
-  <Elicitation label="extract.txt mein kya likhun?" query="extract.txt mein kya script ya instructions likhne chahiye is assignment ke liye?"/>
-  <Elicitation label="40-char SHA link kaise mile?" query="GitHub par 40-character commit SHA wala report.json link kaise copy karun?"/>
-  <Elicitation label="Abhi bhi Incorrect aa raha" query="40-character commit SHA link aur sahi JSON daalne ke baad bhi Incorrect aa raha hai, kya check karun?"/>
-</ElicitationsGroup>
